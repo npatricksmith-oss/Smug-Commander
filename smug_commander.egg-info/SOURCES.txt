@@ -1,0 +1,8 @@
+README.md
+setup.py
+smug_commander.egg-info/PKG-INFO
+smug_commander.egg-info/SOURCES.txt
+smug_commander.egg-info/dependency_links.txt
+smug_commander.egg-info/entry_points.txt
+smug_commander.egg-info/requires.txt
+smug_commander.egg-info/top_level.txt

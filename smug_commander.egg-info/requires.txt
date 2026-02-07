@@ -1,0 +1,5 @@
+typer
+requests
+requests-oauthlib
+python-dotenv
+rich

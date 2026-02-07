@@ -1,0 +1,2 @@
+[console_scripts]
+smug = smug_commander.main:app

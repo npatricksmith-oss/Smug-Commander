@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: smug-commander
+Version: 0.1.0
+Requires-Dist: typer
+Requires-Dist: requests
+Requires-Dist: requests-oauthlib
+Requires-Dist: python-dotenv
+Requires-Dist: rich
+Dynamic: requires-dist
